@@ -1,22 +1,30 @@
 {
-  "name": "asset-verse-client",
+  "name": "asset-verse-server",
   "version": "1.0.0",
-  "description": "",
+  "description": "AssetVerse REST API for asset inventory, employee requests, and subscriptions",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "db:indexes": "node database/indexes.js",
+    "db:seed": "node database/seed.js",
+    "test": "node --test",
+    "audit": "npm audit"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "keywords": [],
-  "author": "",
+  "author": "AssetVerse contributors",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
-    "express": "^5.2.1",
-    "firebase-admin": "^13.6.0",
-    "jsonwebtoken": "^9.0.3",
-    "mongodb": "^7.0.0",
-    "stripe": "^20.1.0"
+    "cors": "2.8.5",
+    "dotenv": "17.2.3",
+    "express": "5.2.1",
+    "express-rate-limit": "8.7.5",
+    "firebase-admin": "14.5.1",
+    "jsonwebtoken": "9.0.3",
+    "mongodb": "7.0.0",
+    "stripe": "20.1.0"
   }
 }

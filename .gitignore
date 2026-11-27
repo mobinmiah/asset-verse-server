@@ -3,3 +3,9 @@ node_modules
 asset-verse-firebase-admin-sdk.json
 key.js
 index-backupd.js
+.env.*
+!.env.example
+node_modules/
+asset-verse-firebase-admin-sdk.json
+key.js
+

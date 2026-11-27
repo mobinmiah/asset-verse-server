@@ -1,0 +1,7 @@
+node_modules
+.env
+.env.*
+!.env.example
+.git
+asset-verse-firebase-admin-sdk.json
+key.js
